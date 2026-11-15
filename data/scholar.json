@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-11-08",
+  "asOf": "2026-11-15",
   "source": "Google Scholar via SerpApi",
-  "citations": 1115,
+  "citations": 1121,
   "h_index": 10,
   "i10_index": 11,
   "papers": {
     "missing-data": {
-      "cites": 462,
+      "cites": 467,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:kRWSkSYxWN8C"
     },
     "latent-construct": {
@@ -14,7 +14,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:sSrBHYA8nusC"
     },
     "info-seeking": {
-      "cites": 91,
+      "cites": 92,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:1qzjygNMrQYC"
     },
     "marketing-review": {
@@ -131,7 +131,7 @@
     {
       "title": "Missing data in surveys: Key concepts, approaches, and applications",
       "year": 2022,
-      "cites": 462
+      "cites": 467
     },
     {
       "title": "Development of a Dynamic Model for Health Information Seeking Behaviour",
@@ -146,7 +146,7 @@
     {
       "title": "Predictors of Health Information–Seeking Behavior: Systematic Literature Review and Network Analysis",
       "year": 2021,
-      "cites": 91
+      "cites": 92
     },
     {
       "title": "Use of Visual Dashboards to Enhance Pharmacy Teaching",
