@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-11-23",
+  "asOf": "2026-11-30",
   "source": "Google Scholar via SerpApi",
-  "citations": 1133,
+  "citations": 1141,
   "h_index": 10,
   "i10_index": 11,
   "papers": {
     "missing-data": {
-      "cites": 476,
+      "cites": 480,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:kRWSkSYxWN8C"
     },
     "latent-construct": {
@@ -14,15 +14,15 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:sSrBHYA8nusC"
     },
     "info-seeking": {
-      "cites": 92,
+      "cites": 94,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:1qzjygNMrQYC"
     },
     "marketing-review": {
-      "cites": 71,
+      "cites": 72,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:yD5IFk8b50cC"
     },
     "medicine-prices": {
-      "cites": 69,
+      "cites": 70,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:eq2jaN3J8jMC"
     },
     "service-quality": {
@@ -56,7 +56,7 @@
     {
       "title": "Prices, availability, and affordability of adult medicines in 54 low-income and middle-income countries: evidence based on a secondary analysis",
       "year": 2025,
-      "cites": 69
+      "cites": 70
     },
     {
       "title": "Conscientious objection–a cross-sectional, vignette-based, mixed methods exploration of Australian pharmacists’ perspectives",
@@ -131,7 +131,7 @@
     {
       "title": "Missing data in surveys: Key concepts, approaches, and applications",
       "year": 2022,
-      "cites": 476
+      "cites": 480
     },
     {
       "title": "Development of a Dynamic Model for Health Information Seeking Behaviour",
@@ -146,7 +146,7 @@
     {
       "title": "Predictors of Health Information–Seeking Behavior: Systematic Literature Review and Network Analysis",
       "year": 2021,
-      "cites": 92
+      "cites": 94
     },
     {
       "title": "Use of Visual Dashboards to Enhance Pharmacy Teaching",
@@ -196,7 +196,7 @@
     {
       "title": "Marketing activity in the community pharmacy sector–a scoping review",
       "year": 2018,
-      "cites": 71
+      "cites": 72
     },
     {
       "title": "Marketing and consumers’ perceptions of service quality in Australian community pharmacies",
