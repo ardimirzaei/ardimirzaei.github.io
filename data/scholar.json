@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "2026-12-07",
   "source": "Google Scholar via SerpApi",
-  "citations": 1141,
+  "citations": 1144,
   "h_index": 10,
   "i10_index": 11,
   "papers": {
@@ -10,7 +10,7 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:kRWSkSYxWN8C"
     },
     "latent-construct": {
-      "cites": 218,
+      "cites": 220,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=I7_fS5sAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=I7_fS5sAAAAJ:sSrBHYA8nusC"
     },
     "info-seeking": {
@@ -61,7 +61,7 @@
     {
       "title": "Conscientious objection–a cross-sectional, vignette-based, mixed methods exploration of Australian pharmacists’ perspectives",
       "year": 2024,
-      "cites": 7
+      "cites": 8
     },
     {
       "title": "An investigation of academic resilience, resilience, and empathy in pharmacy students: Implications for pharmacy education",
@@ -156,7 +156,7 @@
     {
       "title": "How to measure a latent construct: Psychometric principles for the development and validation of measurement instruments",
       "year": 2020,
-      "cites": 218
+      "cites": 220
     },
     {
       "title": "Predictors of health information seeking behavior: a systematic review and network analysis",
